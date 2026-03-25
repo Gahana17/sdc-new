@@ -1,0 +1,16 @@
+{
+  "platformName": "Academic Insight Hub Updated",
+  "eligibilityThreshold": 75,
+  "defaultSubjects": [
+    "Mathematics",
+    "Physics",
+    "Chemistry",
+    "English",
+    "Computer Science"
+  ],
+  "csvDefaults": [
+    "id",
+    "name",
+    "email"
+  ]
+}
